@@ -289,4 +289,10 @@ footer {
 .breadcrumbs li+li:before{content:'›';margin-right:6px;opacity:.7}
 .breadcrumbs a{color:inherit}
 .area-note{margin-top:14px}
+.article-body h2,.article-body h3{text-align:left;margin:22px 0 10px}
+.article-body p,.article-body li{margin-bottom:10px}
+.article-body ul,.article-body ol{padding-left:22px;margin-bottom:14px}
+.location-intro,.location-neighborhoods,.location-local{padding:30px 20px}
+.location-card{background:var(--white);padding:20px;border-radius:10px;box-shadow:var(--shadow);margin-bottom:16px}
+.location-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 @media (max-width:768px){[style*="grid-template-columns"]{grid-template-columns:1fr !important}}
