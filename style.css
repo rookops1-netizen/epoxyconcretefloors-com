@@ -269,3 +269,24 @@ footer {
     .trust-badges { flex-direction: column; gap: 8px; }
     h2 { font-size: 1.6rem; }
 }
+/* ---- 2026-12 conversion + disclosure additions ---- */
+.header-call{font-weight:700;white-space:nowrap;text-decoration:none;margin-left:auto;margin-right:12px}
+.call-bar{display:none}
+@media (max-width:768px){
+  .header-call{display:inline-block;font-size:0.95rem}
+  .call-bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:200;text-align:center;padding:14px 10px;font-size:1.15rem;font-weight:700;background:var(--primary,#1d4ed8);color:#fff;text-decoration:none;box-shadow:0 -2px 10px rgba(0,0,0,.2)}
+  body{padding-bottom:60px}
+}
+.quick-form{padding:40px 0;background:#f5f7fa}
+.quick-form .container{max-width:560px}
+.lead-form label{display:block;font-weight:600;margin:10px 0 4px}
+.lead-form input[type=text],.lead-form input[type=tel]{display:block;width:100%;padding:12px;font-size:1rem;border:1px solid #ccd;border-radius:6px;box-sizing:border-box;margin-top:4px}
+.lead-form button{margin-top:14px;width:100%}
+.lead-form .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.form-note,.disclosure,.disclosure-inline{font-size:0.85rem;opacity:.85}
+.how-steps li{margin:8px 0}
+.breadcrumbs ol{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:0;margin:0 0 12px;font-size:.9rem}
+.breadcrumbs li+li:before{content:'›';margin-right:6px;opacity:.7}
+.breadcrumbs a{color:inherit}
+.area-note{margin-top:14px}
+@media (max-width:768px){[style*="grid-template-columns"]{grid-template-columns:1fr !important}}
